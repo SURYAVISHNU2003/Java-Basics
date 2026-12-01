@@ -1,0 +1,11 @@
+package Java_2027;
+import java.util.*;
+
+public class practice1 {
+	public static void main(String []args) {
+		Scanner sc=new Scanner (System.in);
+		int Celsisus =sc.nextInt();
+		System.out.println((Celsisus*1.8)+32);
+	}
+
+}
